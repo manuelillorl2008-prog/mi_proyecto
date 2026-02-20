@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "mi-proyecto"
+version = "0.1.0"
+description = ""
+authors = ["la piri <manuelillorl2008@gmail.com>"]
+readme = "README.md"
+packages = [{include = "mi_proyecto"}]
+
+[tool.poetry.dependencies]
+python = "^3.14"
+requests = "^2.32.5"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
